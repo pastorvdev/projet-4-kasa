@@ -1,0 +1,31 @@
+$color-accent: #ff6060;
+$color-text: #232336;
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 3rem;
+
+  &__logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $color-accent;
+    text-decoration: none;
+  }
+
+  &__nav {
+    display: flex;
+    gap: 2rem;
+  }
+
+  &__link {
+    color: $color-text;
+    text-decoration: none;
+    font-weight: 500;
+
+    &--active {
+      color: $color-accent;
+    }
+  }
+}
