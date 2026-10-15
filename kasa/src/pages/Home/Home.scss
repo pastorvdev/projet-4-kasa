@@ -1,3 +1,41 @@
+@use '../../styles/variables' as *;
+
 .home {
-  padding: 2rem 3rem;
+  @include page-container;
+  padding-bottom: 50px;
+
+  &__message {
+    text-align: center;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px 60px;
+    margin: 43px 0 0;
+    padding: 56px 50px;
+    list-style: none;
+    background-color: $color-surface;
+    border-radius: $radius-large;
+  }
+
+  @include tablet {
+    &__list {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      padding: 30px;
+    }
+  }
+
+  @include mobile {
+    padding-bottom: 26px;
+
+    &__list {
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-top: 22px;
+      padding: 0;
+      background-color: transparent;
+    }
+  }
 }

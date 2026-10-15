@@ -1,11 +1,12 @@
 import { NavLink } from 'react-router-dom'
+import logo from '../../assets/logo.svg'
 import './Header.scss'
 
 function Header() {
   return (
     <header className="header">
       <NavLink to="/" className="header__logo">
-        Kasa
+        <img src={logo} alt="Kasa" />
       </NavLink>
       <nav className="header__nav">
         <NavLink
@@ -23,7 +24,7 @@ function Header() {
             isActive ? 'header__link header__link--active' : 'header__link'
           }
         >
-          A propos
+          A Propos
         </NavLink>
       </nav>
     </header>

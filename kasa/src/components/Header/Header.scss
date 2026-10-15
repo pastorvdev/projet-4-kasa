@@ -1,31 +1,52 @@
-$color-accent: #ff6060;
-$color-text: #232336;
+@use '../../styles/variables' as *;
 
 .header {
+  @include page-container;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 1.5rem 3rem;
+  padding-block: 45px 50px;
 
   &__logo {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: $color-accent;
-    text-decoration: none;
+    display: block;
+
+    img {
+      display: block;
+      width: 211px;
+      height: auto;
+    }
   }
 
   &__nav {
     display: flex;
-    gap: 2rem;
+    gap: 64px;
   }
 
   &__link {
     color: $color-text;
-    text-decoration: none;
+    font-size: 1.5rem;
     font-weight: 500;
+    text-decoration: none;
 
     &--active {
-      color: $color-accent;
+      text-decoration: underline;
+    }
+  }
+
+  @include mobile {
+    padding-block: 20px 27px;
+
+    &__logo img {
+      width: 145px;
+    }
+
+    &__nav {
+      gap: 26px;
+    }
+
+    &__link {
+      font-size: 0.75rem;
+      text-transform: uppercase;
     }
   }
 }

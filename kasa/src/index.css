@@ -4,8 +4,8 @@
 
 body {
   margin: 0;
-  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
-  color: #232336;
+  font-family: 'Montserrat', system-ui, sans-serif;
+  color: #000;
 }
 
 #root {

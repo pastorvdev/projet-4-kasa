@@ -1,18 +1,33 @@
+@use '../../styles/variables' as *;
+
 .footer {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.5rem;
-  padding: 2rem;
-  background-color: #232336;
+  gap: 42px;
+  min-height: 209px;
+  padding: 66px 20px 30px;
+  background-color: #000;
   color: #fff;
 
   &__logo {
-    font-weight: 700;
+    width: 122px;
+    height: auto;
   }
 
   &__copyright {
-    font-size: 0.8rem;
-    opacity: 0.8;
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-align: center;
+  }
+
+  @include mobile {
+    gap: 14px;
+
+    &__copyright {
+      max-width: 110px;
+      font-size: 0.75rem;
+    }
   }
 }

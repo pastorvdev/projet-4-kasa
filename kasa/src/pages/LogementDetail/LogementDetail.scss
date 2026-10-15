@@ -1,3 +1,6 @@
+@use '../../styles/variables' as *;
+
 .logement-detail {
-  padding: 2rem 3rem;
+  @include page-container;
+  padding-bottom: 50px;
 }
