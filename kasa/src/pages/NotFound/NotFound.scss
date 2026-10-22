@@ -1,21 +1,53 @@
 @use '../../styles/variables' as *;
 
 .not-found {
+  @include page-container;
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding-block: 89px 140px;
   text-align: center;
-  padding: 4rem 2rem;
 
-  h1 {
-    font-size: 8rem;
-    color: $color-accent;
+  &__code {
     margin: 0;
+    color: $color-accent;
+    font-size: 18rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  &__message {
+    margin: 129px 0 0;
+    color: $color-accent;
+    font-size: 2.25rem;
+    font-weight: 500;
   }
 
   &__link {
-    margin-top: 1.5rem;
-    color: #232336;
+    margin-top: 146px;
+    color: $color-text;
+    font-size: 1.125rem;
     font-weight: 500;
+    text-decoration: underline;
+  }
+
+  // Valeurs mobiles provisoires : pas de maquette mobile de la 404
+  @include mobile {
+    padding-block: 100px 80px;
+
+    &__code {
+      font-size: 6rem;
+    }
+
+    &__message {
+      max-width: 260px;
+      margin-top: 11px;
+      font-size: 1.125rem;
+    }
+
+    &__link {
+      margin-top: 130px;
+      font-size: 0.875rem;
+    }
   }
 }
