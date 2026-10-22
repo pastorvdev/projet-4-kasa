@@ -1,0 +1,74 @@
+@use '../../styles/variables' as *;
+
+.collapse {
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    min-height: 52px;
+    padding: 8px 24px 8px 18px;
+    border: none;
+    border-radius: $radius-tiny;
+    background-color: $color-accent;
+    color: #fff;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  &__title {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  &__icon {
+    flex: none;
+    width: 23px;
+    height: auto;
+    transition: transform 0.3s ease;
+  }
+
+  &--open &__icon {
+    transform: rotate(-180deg);
+  }
+
+  // Valeurs provisoires : à ajuster avec les captures des menus dépliés
+  &__content {
+    padding: 27px 18px 19px;
+    border-radius: 0 0 $radius-tiny $radius-tiny;
+    background-color: $color-surface;
+    font-size: 1.125rem;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  @include mobile {
+    &__header {
+      min-height: 30px;
+      padding: 4px 13px 4px 12px;
+    }
+
+    &__title {
+      font-size: 0.8125rem;
+    }
+
+    &__icon {
+      width: 15px;
+    }
+
+    &__content {
+      padding: 16px 12px 12px;
+      font-size: 0.75rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &__icon {
+      transition: none;
+    }
+  }
+}
