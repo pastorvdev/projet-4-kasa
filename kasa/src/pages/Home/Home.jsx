@@ -2,9 +2,8 @@ import { useEffect, useState } from 'react'
 import Banner from '../../components/Banner/Banner'
 import Card from '../../components/Card/Card'
 import bannerImage from '../../assets/banner-home.png'
+import { API_URL } from '../../api'
 import './Home.scss'
-
-const API_URL = 'http://localhost:8080/api/properties'
 
 function Home() {
   const [logements, setLogements] = useState([])

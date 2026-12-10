@@ -10,6 +10,7 @@ function Router() {
       <Route path="/" element={<Home />} />
       <Route path="/logement/:id" element={<LogementDetail />} />
       <Route path="/a-propos" element={<About />} />
+      <Route path="/404" element={<NotFound />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   )

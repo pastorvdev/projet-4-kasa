@@ -4,6 +4,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  // Centre verticalement le logo et le texte quand le footer s'agrandit (voir Layout.scss)
+  justify-content: center;
   gap: 42px;
   min-height: 209px;
   padding: 66px 20px 30px;

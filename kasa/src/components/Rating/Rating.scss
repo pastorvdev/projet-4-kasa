@@ -1,0 +1,25 @@
+@use '../../styles/variables' as *;
+
+.rating {
+  display: flex;
+  gap: 15px;
+
+  &__star {
+    width: 25px;
+    height: 25px;
+    fill: #e3e3e3;
+
+    &--filled {
+      fill: $color-accent;
+    }
+  }
+
+  @include mobile {
+    gap: 7px;
+
+    &__star {
+      width: 15px;
+      height: 15px;
+    }
+  }
+}
